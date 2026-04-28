@@ -2,12 +2,8 @@
 
 **Universidad Técnica de Ambato (UTA)** - Asignatura: Estructura de Datos
 
-## Integrantes
-- [Tu Nombre - Rol]
-- [Nombre 2 - Rol]
-- [Nombre 3 - Rol]
-- [Nombre 4 - Rol]
-
+## Nombre
+  [Jair Alexander Leon Tusa]
 ## Objetivo
 Implementar un árbol binario de búsqueda en C++ para organizar empleados de una empresa.
 
